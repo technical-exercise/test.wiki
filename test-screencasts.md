@@ -68,6 +68,26 @@ The columns of the *list of submissions* table are the following:
 
 ![](export-submission.gif)
 
+# Postpone submission's expiration date
+
+![](postpone-expiration-date.gif)
+
+# Delete submission
+
+![](delete-submission.gif)
+
+# Set label on submission
+
+![](set-label.gif)
+
+# Set status on submission
+
+![](set-status.gif)
+
+# Comment on submission. Comments can be used to communicate with whistleblower.
+
+![](comment.gif)
+
 # Peek
 
 ![](login.gif)
