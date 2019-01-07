@@ -29,14 +29,15 @@ clicking on the *Submissions* link.
 
 The columns of the *list of submissions* table are the following:
 
-1.  Select submission for bulk actions
+1.  Select submission for bulk actions, ie. deletion or expiry date
+    postponement.
 
 2.  Import submission as a zip file containing the submission's
-    materials that's made available for download.
+    materials. This file will be made available for download.
 
-3.  Submissions are identified by an integer.
+3.  The integer that uniquely identifies the submission.
 
-4.  What context the whistleblower's selected when making the
+4.  The context that the whistleblower selected when making the
     submission.
 
 5.  Submissions may be tagged with labels for filtering and management.
