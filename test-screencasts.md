@@ -59,7 +59,10 @@ The columns of the *list of submissions* table are the following:
 10. Indicates whether or not the whistleblower has seen the latest
     update to the submission.
 
-11. The number of documents that the whistleblower has sent.
+11. The amount of documents that the whistleblower has sent.
+
+12. The amount of messages that recipients and whistleblowers have
+    exchanged.
 
 # Peek
 
