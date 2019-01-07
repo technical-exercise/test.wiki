@@ -1,3 +1,19 @@
+# How do I communicate with a whistleblower?
+
+![](whistleblower-workflow.gif)
+
+After they've sent documents, whistleblowers are provided with a key
+that allows them to authenticate on the website at a later time.
+
+This allows whistleblowers to follow up on their submission if they so
+desire.
+
+It's also the mechanism that allows for exchanging messages between
+whistleblowers and recipients.
+
+It's totally up to the whistleblowers to initiate these processes after
+their submissions.
+
 # Login
 
 ![](trim-beginning.gif)
