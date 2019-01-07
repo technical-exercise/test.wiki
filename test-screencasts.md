@@ -64,6 +64,10 @@ The columns of the *list of submissions* table are the following:
 12. The amount of messages that recipients and whistleblowers have
     exchanged.
 
+# Export submission
+
+![](export-submission.gif)
+
 # Peek
 
 ![](login.gif)
