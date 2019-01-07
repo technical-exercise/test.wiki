@@ -1,3 +1,12 @@
+# Login
+
+![](trim-beginning.gif)
+
+The *Login* url is <http://random-strings.onion/#/login>
+
+After logging in, the *list of submissions* table is available by
+clicking on the *Submissions* link.
+
 # List of submissions
 
 ![](list-of-submissions.png)
@@ -40,7 +49,3 @@ The columns of the *list of submissions* table are the following:
 # ffmpeg
 
 ![](ffmpeg.gif)
-
-# ffmpeg trim beginning
-
-![](trim-beginning.gif)
