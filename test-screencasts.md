@@ -87,11 +87,3 @@ The columns of the *list of submissions* table are the following:
 # Comment on submission. Comments can be used to communicate with whistleblower.
 
 ![](comment.gif)
-
-# Peek
-
-![](login.gif)
-
-# ffmpeg
-
-![](ffmpeg.gif)
