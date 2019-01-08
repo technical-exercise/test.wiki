@@ -1,24 +1,8 @@
-# How do I communicate with a whistleblower?
-
-![](whistleblower-workflow.gif)
-
-After they've sent documents, whistleblowers are provided with a key
-that allows them to authenticate on the website at a later time.
-
-This allows whistleblowers to follow up on their submission if they so
-desire.
-
-It's also the mechanism that allows for exchanging messages between
-whistleblowers and recipients.
-
-It's totally up to the whistleblowers to initiate these processes after
-their submissions.
-
 # Login
 
-![](trim-beginning.gif)
+![](login.gif)
 
-The *Login* url is <http://random-strings.onion/#/login>
+The *Login* url is <http://oha6tgqbqokenklv.onion/#/login>
 
 After logging in, the *list of submissions* table is available by
 clicking on the *Submissions* link.
@@ -87,3 +71,19 @@ The columns of the *list of submissions* table are the following:
 # Comment on submission. Comments can be used to communicate with whistleblower.
 
 ![](comment.gif)
+
+# How do I communicate with a whistleblower?
+
+![](whistleblower-workflow.gif)
+
+After they've sent documents, whistleblowers are provided with a key
+that allows them to authenticate on the website at a later time.
+
+This allows whistleblowers to follow up on their submission if they so
+desire.
+
+It's also the mechanism that allows for exchanging messages between
+whistleblowers and recipients.
+
+It's totally up to the whistleblowers to initiate these processes after
+their submissions.
