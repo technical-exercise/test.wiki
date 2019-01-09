@@ -12,7 +12,7 @@ clicking on the *Submissions* link.
 
 ![](list-of-submissions.png)
 
-The columns of the *list of submissions* table are the following:
+The columns of the *list of submissions* table include the following:
 
 1.  Select submission for bulk actions, ie. deletion or postponement of
     expiration date.
